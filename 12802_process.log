@@ -1,0 +1,4 @@
+[2026-02-28 04:01:42] [START] 开始处理项目 wbsu2003-weixin-search-mcp
+[2026-02-28 04:01:47] [INFO] 项目分析: Python项目，使用fastapi-mcp提供SSE协议，需要创建pyproject.toml
+[2026-02-28 04:01:57] [INFO] 创建pyproject.toml完成，包名: iflow-mcp_wbsu2003-weixin-search-mcp
+[2026-02-28 04:04:04] [SUCCESS] 本地测试成功，检测到1个工具: search_wechat_articles

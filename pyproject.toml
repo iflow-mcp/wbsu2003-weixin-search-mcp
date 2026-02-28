@@ -1,0 +1,23 @@
+[project]
+name = "iflow-mcp_wbsu2003-weixin-search-mcp"
+version = "0.1.0"
+description = "微信文章搜索MCP服务，基于FastAPI和fastapi-mcp提供SSE协议支持"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "fastapi[standard]",
+    "mcp",
+    "fastapi-mcp",
+    "miku_ai",
+    "uvicorn",
+]
+
+[project.scripts]
+weixin-search-mcp = "main_stdio:mcp"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+packages = ["."]
